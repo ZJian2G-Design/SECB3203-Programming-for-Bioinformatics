@@ -11,3 +11,4 @@ Student: Seah Zhang Jian (A24CS0297)
 - Lab06: Files, Exceptions & Defensive I/O
 - Lab07: Object-Oriented Programming for Biological Sequences and Samples (`models.py`)
 - Lab08: NumPy for a Gene Count Matrix (`arrays.py`)
+- Lab09: Pandas for Sample Tables (`tables.py`)
